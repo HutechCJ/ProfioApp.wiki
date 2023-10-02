@@ -1,10 +1,10 @@
-# Introduction
+## Introduction
 
 These developer guidelines provide a framework for maintaining consistency, efficiency, and best practices in our development processes. Adhering to these guidelines will help us produce high-quality software and collaborate effectively within our development teams.
 
-# Principles
+## Principles
 
-## SOLID, KISS, YAGNI
+### SOLID, KISS, YAGNI
 
 1. **SOLID Principles**
    - **Single Responsibility Principle (SRP)**: Each class or module should have only one reason to change.
@@ -21,9 +21,9 @@ These developer guidelines provide a framework for maintaining consistency, effi
    - Don't add features or code that you anticipate needing in the future but do not currently need.
    - Focus on delivering functionality required by the present requirements.
 
-# Development Process
+## Development Process
 
-## Agile and Scrum
+### Agile and Scrum
 
 1. **Agile Methodology**
    - Embrace the Agile development methodology, which emphasizes iterative and collaborative development.
@@ -32,7 +32,7 @@ These developer guidelines provide a framework for maintaining consistency, effi
    - Follow Scrum practices for project management, including regular sprint planning, daily stand-ups, sprint reviews, and retrospectives.
    - Collaborate with cross-functional teams to achieve project goals.
 
-## Gitflow Workflow
+### Gitflow Workflow
 
 1. **Gitflow Workflow**
    - Use the Gitflow workflow to manage code branching and releases.
@@ -42,7 +42,7 @@ These developer guidelines provide a framework for maintaining consistency, effi
    - Commit frequently with clear and descriptive commit messages.
    - Ensure code changes are well-documented in pull requests.
 
-# Coding Standards
+## Coding Standards
 
 1. **Code Consistency**
    - Adhere to a consistent code style guide (e.g., PEP 8 for Python, ESLint for JavaScript) for the respective programming language.
@@ -64,6 +64,6 @@ These developer guidelines provide a framework for maintaining consistency, effi
 6. **Security**
    - Follow secure coding practices to prevent common security vulnerabilities.
 
-# Conclusion
+## Conclusion
 
 By following these developer guidelines, we aim to foster a culture of collaboration, quality, and efficiency in our development efforts. Regularly reviewing and updating these guidelines will ensure that our development processes remain effective and aligned with industry best practices.
