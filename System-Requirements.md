@@ -1,9 +1,9 @@
-# Supported Platforms:
+## Supported Platforms:
 - Windows (with WSL)
 - macOS
 - Linux
 
-# General Requirements for all Platforms:
+## General Requirements for all Platforms:
 
 1. **.NET SDK 7.0:**
    - Download and install the [.NET SDK 7.0](https://dotnet.microsoft.com/download/dotnet/7.0) or above from the official Microsoft website.
@@ -34,7 +34,7 @@
 9. **Terraform:**
    - Install Terraform by downloading the binary from the official [Terraform website](https://www.terraform.io/downloads.html).
 
-# Platform-Specific Requirements:
+## Platform-Specific Requirements:
 
 **For Windows (with WSL):**
 - Ensure that Windows Subsystem for Linux (WSL) is installed. You can enable it from Windows Features or using PowerShell.
@@ -46,7 +46,7 @@
 **For Linux:**
 - No additional platform-specific requirements beyond the general requirements listed above.
 
-# Recommended Hardware Requirements:
+## Recommended Hardware Requirements:
 
 - **Memory (RAM):** 16GB of RAM is recommended. This amount of RAM is advised to ensure smooth operation when running multiple Docker containers. Running the application with 8GB of RAM may lead to performance issues and resource constraints.
 
